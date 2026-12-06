@@ -1,0 +1,7 @@
+﻿dataset,total_records,total_columns,missing_values,duplicate_records
+company_profile,1,15,0,0
+founders,7,5,0,0
+leadership,15,6,0,0
+services,12,7,0,0
+subsidiaries,7,5,0,0
+scraped_data,7,4,7,0

@@ -1,0 +1,19 @@
+Company Intelligence Report: Infosys Limited
+
+Total founders recorded: 7
+Total leadership records: 15
+Total services recorded: 12
+Total associated entities recorded: 7
+Total successfully scraped pages: 0
+
+Top keywords identified:
+topaz: 1
+cobalt: 1
+finacle: 1
+edgeverve: 1
+equinox: 1
+cyber: 1
+security: 1
+engineering: 1
+digital: 1
+process: 1
