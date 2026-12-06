@@ -228,3 +228,8 @@ This checks the verified executive records and SQLite database integrity.
 ---
 
 This project demonstrates practical skills in data research, Python automation, data cleaning, structured storage, analytical visualisation and dashboard development.
+## Live Project Links
+
+- Website: https://karthika-mukesh.github.io/Infosys-Company-Intelligence/
+- Interactive Dashboard: https://infosys-intelligence-karthika1.streamlit.app/
+- GitHub Repository: https://github.com/karthika-mukesh/Infosys-Company-Intelligence
