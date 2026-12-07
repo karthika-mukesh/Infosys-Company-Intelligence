@@ -332,3 +332,55 @@ try:
 
 except FileNotFoundError:
     st.error("Executive intelligence dataset not found.")
+
+
+# ==========================================
+# COMPANY NETWORK
+# ==========================================
+
+st.header("Company Network")
+st.write("Infosys subsidiaries and associated entities")
+
+import os
+
+subsidiary_path = os.path.join(
+    "data", "processed", "cleaned_subsidiaries.csv"
+)
+
+if os.path.exists(subsidiary_path):
+
+    network_df = pd.read_csv(subsidiary_path)
+
+    st.metric("Total Subsidiary Records", len(network_df))
+
+    st.subheader("Subsidiary Directory")
+
+    search = st.text_input(
+        "Search subsidiaries",
+        key="network_search"
+    )
+
+    if search:
+        network_df = network_df[
+            network_df.astype(str).apply(
+                lambda row: row.str.contains(
+                    search, case=False, na=False
+                ).any(),
+                axis=1
+            )
+        ]
+
+    st.dataframe(
+        network_df,
+        use_container_width=True
+    )
+
+    st.download_button(
+        "Download Subsidiary Dataset",
+        data=network_df.to_csv(index=False),
+        file_name="infosys_subsidiaries.csv",
+        mime="text/csv"
+    )
+
+else:
+    st.warning("Subsidiary dataset not found.")
