@@ -1,0 +1,8 @@
+﻿page_url,http_status,scraping_status,combined_text
+https://www.infosys.com/,403,HTTP Error,
+https://www.infosys.com/about/overview.html,403,HTTP Error,
+https://www.infosys.com/about/history.html,403,HTTP Error,
+https://www.infosys.com/about/management-profiles.html,403,HTTP Error,
+https://www.infosys.com/about/management-profiles/executive-committee.html,403,HTTP Error,
+https://www.infosys.com/about/subsidiaries.html,403,HTTP Error,
+https://www.infosys.com/about/alliances.html,403,HTTP Error,

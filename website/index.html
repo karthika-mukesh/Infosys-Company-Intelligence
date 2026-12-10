@@ -1,0 +1,301 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Infosys | Company Intelligence</title>
+<style>
+:root {
+    --bg: #080d18;
+    --panel: #111a2b;
+    --panel2: #172338;
+    --text: #f4f7ff;
+    --muted: #9ba9bd;
+    --accent: #58d6c5;
+    --line: rgba(255,255,255,.10);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+}
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 8%;
+    background: rgba(8,13,24,.95);
+    border-bottom: 1px solid var(--line);
+}
+.logo { font-size: 21px; font-weight: bold; letter-spacing: 1px; }
+.logo span { color: var(--accent); }
+.nav-links { display: flex; gap: 25px; }
+.nav-links a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 14px;
+}
+.nav-links a:hover { color: var(--accent); }
+.hero {
+    padding: 100px 8% 90px;
+    background: radial-gradient(ellipse at 85% 20%, #183c50 0%, transparent 40%);
+}
+.tag {
+    display: inline-block;
+    border: 1px solid rgba(88,214,197,.4);
+    color: var(--accent);
+    padding: 7px 13px;
+    border-radius: 30px;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+h1 {
+    font-size: clamp(38px, 6vw, 68px);
+    line-height: 1.12;
+    margin: 25px 0;
+    max-width: 850px;
+}
+h1 span { color: var(--accent); }
+.hero p { color: var(--muted); max-width: 650px; font-size: 17px; }
+.actions { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 30px; }
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    padding: 13px 22px;
+    border-radius: 7px;
+    font-weight: bold;
+}
+.primary { background: var(--accent); color: #06131b; }
+.secondary { border: 1px solid var(--line); color: white; }
+section { padding: 75px 8%; }
+.section-label {
+    color: var(--accent);
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+h2 { font-size: 32px; margin: 10px 0 14px; }
+.section-intro { color: var(--muted); max-width: 700px; margin-bottom: 30px; }
+.metrics, .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 18px;
+}
+.metric, .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 24px;
+}
+.metric strong { display: block; font-size: 30px; color: var(--accent); }
+.metric span { color: var(--muted); font-size: 13px; }
+.card h3 { margin-bottom: 9px; font-size: 18px; }
+.card p { color: var(--muted); font-size: 14px; }
+.card .role { color: var(--accent); font-size: 13px; margin-bottom: 10px; }
+.dark-section { background: #0d1524; }
+.workflow {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 15px;
+}
+.step {
+    padding: 22px;
+    border-left: 2px solid var(--accent);
+    background: var(--panel);
+    border-radius: 5px;
+}
+.step b { color: var(--accent); font-size: 13px; }
+.step h3 { margin: 8px 0; }
+.step p { color: var(--muted); font-size: 14px; }
+.dashboard {
+    background: linear-gradient(120deg, #123343, #14243a);
+    border: 1px solid rgba(88,214,197,.25);
+    border-radius: 16px;
+    padding: 40px;
+}
+.dashboard p { color: #c3d0df; max-width: 650px; margin: 12px 0 24px; }
+footer {
+    padding: 30px 8%;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 13px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+@media(max-width:700px) {
+    nav { align-items: flex-start; flex-direction: column; gap: 12px; }
+    .nav-links { gap: 14px; flex-wrap: wrap; }
+    .hero { padding-top: 70px; }
+    section { padding: 55px 6%; }
+    .dashboard { padding: 25px; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+    <div class="logo">INFO<span>SYS</span> / INTELLIGENCE</div>
+    <div class="nav-links">
+        <a href="#overview">Overview</a>
+        <a href="#leadership">Leadership</a>
+        <a href="#methodology">Methodology</a>
+        <a href="#technology">Technology</a>
+    </div>
+</nav>
+
+<header class="hero">
+    <span class="tag">STAGE-X · COMPANY INTELLIGENCE 2026</span>
+    <h1>Understanding companies through <span>data intelligence.</span></h1>
+    <p>
+        An analytical research platform exploring Infosys through company
+        research, public filings, executive intelligence, structured data
+        processing and interactive visualisation.
+    </p>
+    <div class="actions">
+        <a class="btn primary" href="http://localhost:8501" target="_blank">
+            Explore Interactive Dashboard ↗
+        </a>
+        <a class="btn secondary" href="#overview">Explore Research</a>
+    </div>
+</header>
+
+<section id="overview">
+    <div class="section-label">Company overview</div>
+    <h2>Infosys at a glance</h2>
+    <p class="section-intro">
+        Infosys Limited is an Indian multinational information technology
+        company providing consulting, technology, outsourcing and digital
+        services. This project organises publicly available company
+        information into an analytical platform.
+    </p>
+    <div class="metrics">
+        <div class="metric"><strong>1981</strong><span>Year founded</span></div>
+        <div class="metric"><strong>IT</strong><span>Industry</span></div>
+        <div class="metric"><strong>FY2026</strong><span>Filing period analysed</span></div>
+        <div class="metric"><strong>5</strong><span>Verified leadership records</span></div>
+    </div>
+</section>
+
+<section class="dark-section" id="leadership">
+    <div class="section-label">Leadership intelligence</div>
+    <h2>Verified leadership directory</h2>
+    <p class="section-intro">
+        The following names and designations were extracted and checked
+        against the FY2026 SEC filing used in this project.
+    </p>
+    <div class="cards">
+        <div class="card">
+            <div class="role">Executive Leadership</div>
+            <h3>Salil Parekh</h3>
+            <p>Chief Executive Officer and Managing Director</p>
+        </div>
+        <div class="card">
+            <div class="role">Finance</div>
+            <h3>Jayesh Sanghrajka</h3>
+            <p>Chief Financial Officer</p>
+        </div>
+        <div class="card">
+            <div class="role">Legal and Compliance</div>
+            <h3>Inderpreet Sawhney</h3>
+            <p>Chief Legal Officer and Chief Compliance Officer</p>
+        </div>
+        <div class="card">
+            <div class="role">Human Resources</div>
+            <h3>Shaji Mathew</h3>
+            <p>Chief Human Resources Officer</p>
+        </div>
+        <div class="card">
+            <div class="role">Board Leadership</div>
+            <h3>Nandan M. Nilekani</h3>
+            <p>Non-executive, Non-Independent Chairman</p>
+        </div>
+    </div>
+</section>
+
+<section id="methodology">
+    <div class="section-label">Research methodology</div>
+    <h2>From public information to intelligence</h2>
+    <p class="section-intro">
+        A structured workflow combining research, automated data collection,
+        processing, validation and visualisation.
+    </p>
+    <div class="workflow">
+        <div class="step">
+            <b>01 / RESEARCH</b>
+            <h3>Company Research</h3>
+            <p>Collected company profile, founders, leadership and business information.</p>
+        </div>
+        <div class="step">
+            <b>02 / COLLECTION</b>
+            <h3>Web Automation</h3>
+            <p>Tested public sources and accessed the available SEC filing.</p>
+        </div>
+        <div class="step">
+            <b>03 / PROCESSING</b>
+            <h3>Data Intelligence</h3>
+            <p>Cleaned records, classified leadership roles and generated structured summaries.</p>
+        </div>
+        <div class="step">
+            <b>04 / STORAGE</b>
+            <h3>Database</h3>
+            <p>Organised company information in a relational SQLite database.</p>
+        </div>
+        <div class="step">
+            <b>05 / ANALYTICS</b>
+            <h3>Visualisation</h3>
+            <p>Created interactive charts, filters and leadership profiles.</p>
+        </div>
+    </div>
+</section>
+
+<section class="dark-section" id="technology">
+    <div class="section-label">Technology stack</div>
+    <h2>Tools behind the platform</h2>
+    <p class="section-intro">
+        Technologies used to collect, process, store and present company data.
+    </p>
+    <div class="cards">
+        <div class="card"><h3>Python</h3><p>Automation, extraction and data processing.</p></div>
+        <div class="card"><h3>Pandas</h3><p>Data cleaning, transformation and validation.</p></div>
+        <div class="card"><h3>BeautifulSoup</h3><p>HTML parsing and web data collection.</p></div>
+        <div class="card"><h3>SQLite</h3><p>Structured relational data storage.</p></div>
+        <div class="card"><h3>Streamlit</h3><p>Interactive analytical dashboard.</p></div>
+        <div class="card"><h3>Plotly</h3><p>Interactive charts and visual analytics.</p></div>
+        <div class="card"><h3>HTML & CSS</h3><p>Responsive website interface.</p></div>
+        <div class="card"><h3>AI-assisted analysis</h3><p>Research assistance and rule-based NLP classification.</p></div>
+    </div>
+</section>
+
+<section>
+    <div class="dashboard">
+        <div class="section-label">Interactive analytics</div>
+        <h2>Explore the company intelligence dashboard</h2>
+        <p>
+            Explore company information, leadership records, data quality,
+            keyword analysis and interactive visualisations in the dashboard.
+        </p>
+        <a class="btn primary" href="http://localhost:8501" target="_blank">
+            Launch Dashboard ↗
+        </a>
+    </div>
+</section>
+
+<footer>
+    <span>Stage-X Company Intelligence Project · 2026</span>
+    <span>Research · Data Processing · Analytics · Visualisation</span>
+</footer>
+
+</body>
+</html>
+
+
+
